@@ -12,7 +12,7 @@ Use `socket.send()` with any the following arguments to control mpd:
 - `consume`
 - `updateAll`
 - `volume,<int>`
-- `playid,<int>`
+- `playId,<int>`
 - `deleteId,<int>`
 - `playPath,<string>`
 - `addPath,<string> `
