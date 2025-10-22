@@ -16,6 +16,6 @@ Use `socket.send()` with any the following arguments to control mpd:
 - `deleteId,<int>`
 - `playPath,<string>`
 - `addPath,<string> `
-- seekCur,<int>
-- update,<string>
+- `seekCur,<int>`
+- `update,<string>`
 
