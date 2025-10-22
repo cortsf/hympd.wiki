@@ -19,3 +19,18 @@ Use `socket.send()` with any the following arguments to control mpd:
 - `seekCur,<int>`
 - `update,<string>`
 
+
+### Example
+``` javascript
+// ==UserScript==
+// @run-at document-idle
+// @match http://localhost:3003/*
+// ==/UserScript==
+
+
+if(window.location.pathname == "/queue"){
+    document.querySelector('#currentSong').addEventListener('click', () => { socket.send('toggle') });
+}
+```
+
+
