@@ -4,7 +4,6 @@ Use `socket.send()` with any the following arguments to control mpd:
 - `stop`
 - `next`
 - `previous` 
-- `status` 
 - `clear`
 - `random`
 - `repeat`
