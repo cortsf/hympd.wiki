@@ -1,4 +1,4 @@
-Use `socket.send()` with any the following arguments to control mpd. The user interface will update accordingly.
+Use `socket.send()` with any the following arguments to control mpd. The user interface will/should update accordingly.
 
 - `toggle`
 - `stop`
