@@ -1,5 +1,6 @@
 Use `socket.send()` with any the following arguments to control mpd. The user interface will/should update accordingly.
 
+- `status` This will update the user interface. Unlike MPD's `status` which is just for retrieving information.
 - `toggle` (play/pause)
 - `stop`
 - `next`
