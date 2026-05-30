@@ -19,6 +19,8 @@ Use `socket.send()` with any the following arguments to control mpd. The user in
 - `update,<string>`
 
 
+See [MPD command referece](https://mpd.readthedocs.io/en/latest/protocol.html#command-reference) for more information
+
 ### Example
 ``` javascript
 // ==UserScript==
