@@ -43,7 +43,7 @@ if(window.location.pathname == "/browse"){
     document.querySelectorAll('nav')[0].style.background="#260";
     document.querySelector('body > div').style.background="#f80";
 
-    // Update folders using `socket.send(update,<path>)`
+    // On each "folder" type row, include a button sending `socket.send(update,<path>)`
     document.querySelectorAll('tr').forEach(row => {
 	if (row.getElementsByTagName('td')[0].getElementsByTagName('svg')[0].classList.contains("feather-folder")) {
 	    const node = document.createElement("button");
