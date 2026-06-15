@@ -48,7 +48,7 @@ if(window.location.pathname == "/browse"){
 	if (row.getElementsByTagName('td')[0].getElementsByTagName('svg')[0].classList.contains("feather-folder")) {
 	    const node = document.createElement("button");
 	    node.classList.add("cursor-pointer");
-	    node.innerHTML = '<i class="size-4" data-feather="refresh-ccw"></i>'
+	    node.innerHTML = '<i class="size-4 stroke-3" data-feather="refresh-ccw"></i>'
 	    row.lastChild.prepend(node);
 	    const playBtn = row.querySelector("button[onclick^=\"socket.send('playPath,\"]");
 	    const path = playBtn.getAttribute('onclick').match(/playPath,(.*)'\)/)[1];
