@@ -37,12 +37,13 @@ if(window.location.pathname == "/queue"){
     document.querySelector('#currentSong').addEventListener('click', () => { socket.send('toggle') });
 }
 
+
+
 if(window.location.pathname == "/browse"){ 
 
     // Basic Theming
     document.querySelectorAll('nav')[0].style.background="#260";
     document.querySelector('body > div').style.background="#f80";
-
 
     // On each "folder" type row, include an update button sending `socket.send(update,<path>)`
     document.querySelectorAll('tr').forEach(row => {
