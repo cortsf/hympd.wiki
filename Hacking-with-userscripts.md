@@ -40,7 +40,6 @@ if(window.location.pathname == "/queue"){
 
 
 if(window.location.pathname == "/browse"){ 
-
     // Basic Theming
     document.querySelectorAll('nav')[0].style.background="#260";
     document.querySelector('body > div').style.background="#f80";
