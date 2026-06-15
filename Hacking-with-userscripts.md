@@ -1,4 +1,4 @@
-Use `socket.send()` with any the following arguments to control mpd. The user interface will/should update accordingly.
+Use `socket.send()` with any the following arguments to control MPD. The user interface will/should update accordingly.
 
 - `status` Call this to manually trigger an update of the interface. It doesn't mirrors MPD's `status` which is just for retrieving information. See [#11](https://github.com/cortsf/hympd/issues/11).
 - `toggle` (play/pause)
