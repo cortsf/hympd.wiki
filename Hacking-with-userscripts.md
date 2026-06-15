@@ -32,18 +32,16 @@ Note: In the future hympd should provide more id's and classes allowing to acces
 // @match http://hympd.local/*
 // ==/UserScript==
 
-if(window.location.pathname == "/queue"){ 
-    // Basic MPD command
+if(window.location.pathname == "/" || window.location.pathname == "/queue"){ 
+    // Basic MPD command:
     document.querySelector('#currentSong').addEventListener('click', () => { socket.send('toggle') });
+    // Basic Theming:
+    document.querySelectorAll('nav')[0].style.background="#260";
+    document.querySelector('body > div').style.background="#f80";
 }
 
 
-
 if(window.location.pathname == "/browse"){ 
-    // Basic Theming
-    document.querySelectorAll('nav')[0].style.background="#260";
-    document.querySelector('body > div').style.background="#f80";
-
     // On each "folder" type row, include an update button sending `socket.send(update,<path>)`
     document.querySelectorAll('tr').forEach(row => {
 	if (row.getElementsByTagName('td')[0].getElementsByTagName('svg')[0].classList.contains("feather-folder")) {
