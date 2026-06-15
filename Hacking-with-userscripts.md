@@ -41,13 +41,14 @@ if(window.location.pathname == "/" || window.location.pathname == "/queue"){
 }
 
 
+
 if(window.location.pathname == "/browse"){ 
     // On each "folder" type row, include an update button sending `socket.send(update,<path>)`
     document.querySelectorAll('tr').forEach(row => {
 	if (row.getElementsByTagName('td')[0].getElementsByTagName('svg')[0].classList.contains("feather-folder")) {
 	    const node = document.createElement("button");
 	    node.classList.add("cursor-pointer");
-	    node.innerHTML = "↻";
+	    node.innerHTML = '<i class="size-4" data-feather="refresh-ccw"></i>'
 	    row.lastChild.prepend(node);
 	    const playBtn = row.querySelector("button[onclick^=\"socket.send('playPath,\"]");
 	    const path = playBtn.getAttribute('onclick').match(/playPath,(.*)'\)/)[1];
